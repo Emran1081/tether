@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Dark first: these are the colors in both day and night mode. -->
+<!-- Pixel-style light colors. Android 12+ replaces these with the wallpaper colors (values-v31). -->
 <resources>
-    <color name="accent">#2FD3BE</color>
-    <color name="background">#0B0F10</color>
-    <color name="surface">#161C1D</color>
-    <color name="text">#ECF2F1</color>
-    <color name="muted">#8E9A98</color>
-    <color name="ok">#4CD787</color>
-    <color name="warn">#F0B03F</color>
-    <color name="bad">#FF5F57</color>
-    <bool name="light_bars">false</bool>
+    <color name="accent">#0B57D0</color>
+    <color name="background">#FDFBFF</color>
+    <color name="surface">#E9EEF6</color>
+    <color name="text">#1F1F1F</color>
+    <color name="muted">#5E6368</color>
+    <color name="ok">#146C2E</color>
+    <color name="warn">#9A5B00</color>
+    <color name="bad">#BA1A1A</color>
+    <bool name="light_bars">true</bool>
 </resources>
