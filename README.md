@@ -287,3 +287,4 @@ MIT, see [LICENSE](LICENSE). Third-party components and their licences: [NOTICE]
 ## Star history
 
 <a href="https://star-history.com/#amirwmr/tether&Date"><img src="https://api.star-history.com/svg?repos=amirwmr/tether&type=Date" alt="Star history chart" width="600"></a>
+
